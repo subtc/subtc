@@ -5,6 +5,7 @@
 # Gateway V4.2  ·  Bitcoin Only  ·  Stateless · Idempotent · curl-first
 # API CURL POST ONLY : https://subtc.net/api
 # website: https://subtc.net
+# AI LLM.TXT : https://subtc.net/llms-full.txt
 ============================================================
 
 BASE="https://api.subtc.net"
