@@ -276,4 +276,4 @@ curl -sS -X POST "$BASE/v1/btc?mode=watch_list" \
 # ─────────────────────────────────────────────
 # TOR ACCESS (optional)
 # ─────────────────────────────────────────────
-# curl --socks5-hostname 127.0.0.1:9050 http:///http://ofwahoue652hjkwdc4osoc52tc6gu62ybjgc43jnuz4fleojadx73wyd.onion/health
+# curl --socks5-hostname 127.0.0.1:9050 http://ofwahoue652hjkwdc4osoc52tc6gu62ybjgc43jnuz4fleojadx73wyd.onion/health
